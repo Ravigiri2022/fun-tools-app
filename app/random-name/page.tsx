@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 
 export default function RandomName() {
     const [input, setInput] = useState("");
-    const [names, setNames] = useState([]);
-    const [selected, setSelected] = useState(null);
+    const [names, setNames] = useState<string[]>([]);
+    const [selected, setSelected] = useState<string | null>(null);
 
     function pick() {
         if (names.length > 0) {
